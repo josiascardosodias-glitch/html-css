@@ -1,3 +1,12 @@
+## Sobre este repositório
+
+> **Este projeto não é meu.** É um fork do repositório [`gustavoguanabara/html-css`](https://github.com/gustavoguanabara/html-css),
+> do professor **Gustavo Guanabara** (Curso em Vídeo). Todo o conteúdo (aulas, PDFs, exercícios e a mascote) é dele e
+> está sob a licença MIT do projeto original (veja o arquivo `LICENSE`). Mantenho esta cópia só para estudo; acesse
+> o original para a versão oficial e atualizada.
+
+---
+
 <img src="imagens/mascote.png" align="right" width="300">
 
 # Curso de HTML5 e CSS3
